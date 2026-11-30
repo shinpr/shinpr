@@ -13,7 +13,7 @@ rather than speculation.
 
 Sharing learnings through writing.
 
-Latest: [Strict Boundaries, Free Path: How I Design a Software Factory](https://www.norsica.jp/blog/how-i-design-a-software-factory)
+Latest: [One Review Finding Survived Seven Reviews. It Was Right Every Time.](https://www.norsica.jp/blog/one-review-finding-survived-seven-reviews)
 
 ### Projects
 
