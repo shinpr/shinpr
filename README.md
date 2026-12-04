@@ -19,7 +19,7 @@ Latest: [One Review Finding Survived Seven Reviews. It Was Right Every Time.](ht
 
 **🏭 Software Factory**
 
-- [ovenspring](https://github.com/shinpr/ovenspring) - Plans sprints toward your product goal and carries each issue to a merged pull request with Claude Code, Codex, or OpenCode, asking you in Slack only for the decisions that need a person
+- [ovenspring](https://github.com/shinpr/ovenspring) - Give it a product goal and the issues as they were written. Its coding agents propose the sprint and carry it through to merge, with you making the product calls.
 
 **🛠 Agentic Development Frameworks**
 
