@@ -13,7 +13,7 @@ rather than speculation.
 
 Sharing learnings through writing.
 
-Latest: [One Review Finding Survived Seven Reviews. It Was Right Every Time.](https://www.norsica.jp/blog/one-review-finding-survived-seven-reviews)
+Latest: [Where Gemini 4 Neon Fits Next to Claude Opus 5.5](https://www.norsica.jp/blog/neon-next-to-opus)
 
 ### Projects
 
