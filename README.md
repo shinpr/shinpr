@@ -13,7 +13,7 @@ rather than speculation.
 
 Sharing learnings through writing.
 
-Latest: [Where Gemini 4 Neon Fits Next to Claude Opus 5.5](https://www.norsica.jp/blog/neon-next-to-opus)
+Latest: [Two Prompt Changes to Keep Review Findings From Growing the Code](https://www.norsica.jp/blog/two-prompt-changes-review-findings)
 
 ### Projects
 
