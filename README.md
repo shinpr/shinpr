@@ -13,7 +13,7 @@ rather than speculation.
 
 Sharing learnings through writing.
 
-Latest: [Two Prompt Changes to Keep Review Findings From Growing the Code](https://www.norsica.jp/blog/two-prompt-changes-review-findings)
+Latest: [GPT-6.3 Astra Just Took the Job I Gave My Cheapest Model](https://www.norsica.jp/blog/gpt-6-3-astra-luna-and-sol)
 
 ### Projects
 
