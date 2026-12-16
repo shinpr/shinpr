@@ -13,7 +13,7 @@ rather than speculation.
 
 Sharing learnings through writing.
 
-Latest: [GPT-6.3 Astra Just Took the Job I Gave My Cheapest Model](https://www.norsica.jp/blog/gpt-6-3-astra-luna-and-sol)
+Latest: [Can the Old Prompt Fail Your New Test?](https://www.norsica.jp/blog/can-the-old-prompt-fail-your-new-test)
 
 ### Projects
 
