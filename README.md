@@ -13,7 +13,7 @@ rather than speculation.
 
 Sharing learnings through writing.
 
-Latest: [Can the Old Prompt Fail Your New Test?](https://www.norsica.jp/blog/can-the-old-prompt-fail-your-new-test)
+Latest: [How AI Workflows Accumulate Process Debt](https://www.norsica.jp/blog/how-ai-workflows-accumulate-process-debt)
 
 ### Projects
 
