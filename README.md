@@ -25,6 +25,7 @@ Latest: [How AI Workflows Accumulate Process Debt](https://www.norsica.jp/blog/h
 
 - [claude-code-workflows](https://github.com/shinpr/claude-code-workflows) - Keeps Claude Code focused on the result you agreed on, even when complex work uncovers tempting side issues
 - [codex-workflows](https://github.com/shinpr/codex-workflows) - Keeps Codex from turning a focused request into extra features, settings, and complexity while still delivering what you asked for
+- [antigravity-workflows](https://github.com/shinpr/antigravity-workflows) - Let Antigravity CLI agents implement and review a change without turning every suggestion into code you have to maintain
 - [grok-workflows](https://github.com/shinpr/grok-workflows) - Use claude-code-workflows on Grok without maintaining a separate copy of its design, implementation, and review workflows
 - [galley](https://github.com/shinpr/galley) - Makes lower-cost or specialized coding models practical by pairing them with independent supervision and review-ready PRs
 - [ai-coding-project-boilerplate](https://github.com/shinpr/ai-coding-project-boilerplate) - Start a TypeScript project with a Claude Code setup your team can version, share, and use from design through verification
