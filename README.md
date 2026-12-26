@@ -49,6 +49,7 @@ Latest: [How AI Workflows Accumulate Process Debt](https://www.norsica.jp/blog/h
 - [pr-review-skill](https://github.com/shinpr/pr-review-skill) - Gives every reviewer the same complete PR snapshot, then lets you approve findings before they are posted
 - [rashomon](https://github.com/shinpr/rashomon) - Tests whether a prompt or skill actually improves agent behavior before you ship it
 - [sub-agents-skills](https://github.com/shinpr/sub-agents-skills) - Reuse the same agent definitions across coding tools, including Antigravity, Claude Code, Codex, OpenCode, and Pi.
+- [undrift](https://github.com/shinpr/undrift) - Helps Codex spot when it’s solving the wrong problem, even if the code works and the tests pass
 
 **📋 Awesome Lists**
 
